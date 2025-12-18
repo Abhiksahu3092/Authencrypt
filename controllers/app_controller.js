@@ -1,7 +1,6 @@
 const App = require("../models/app");
 const { randomBytes } = require("crypto");
 
-// Controller function
 async function registerApp(req, res) {
   try {
     const { name } = req.body;
@@ -15,7 +14,6 @@ async function registerApp(req, res) {
       client_secret: randomBytes(32).toString("hex")
     });
 
-
     res.status(201).json({
       message: "App registered successfully",
       client_id: app.client_id,
@@ -27,5 +25,4 @@ async function registerApp(req, res) {
   }
 }
 
-// Export separately
-module.exports=registerApp;
+module.exports = registerApp;

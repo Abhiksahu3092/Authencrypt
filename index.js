@@ -15,7 +15,7 @@ app.use(express.json());
 
 // Routes
 app.use("/api/apps", appRoutes);
-app.use("/api/users", userRoutes)
+app.use("/api/users", userRoutes);
 
 
 // Sync DB and start server
